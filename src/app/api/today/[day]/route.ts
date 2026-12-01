@@ -14,6 +14,13 @@ export async function GET(
       );
     }
 
+    if (!/^[0-9]+$/.test(day)) {
+      return NextResponse.json(
+        { error: { message: '不正なリクエスト' } },
+        { status: 400 }
+      );
+    }
+
     const res = await fetch("https://today-api.nuko-server.xyz/today/" + day + ".json");
 
     return NextResponse.json(await res.json(), { status: res.status });
