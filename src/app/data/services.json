@@ -48,6 +48,12 @@
                     "description": "テキストを簡単に共有できます。",
                     "icon_url": "/services/textToLink.png",
                     "url": "https://txt.nuk.red"
+                },
+                {
+                    "name": "今日の情報",
+                    "description": "今日の情報を知ることができます。",
+                    "icon_url": "/services/today-info.svg",
+                    "url": "/services/today"
                 }
             ]
         },
