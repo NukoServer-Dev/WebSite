@@ -48,6 +48,12 @@
                     "description": "テキストを簡単に共有できます。",
                     "icon_url": "/services/textToLink.png",
                     "url": "https://txt.nuk.red"
+                },
+                {
+                    "name": "Uploader.jpチェッカー",
+                    "description": "テキストを簡単に共有できます。",
+                    "icon_url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZjdiMGYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1jbG91ZC11cGxvYWQgcHJldmlldy1pY29uIj48cGF0aCBkPSJNMTIgMTN2OCIvPjxwYXRoIGQ9Ik01IDE2Ljc1QTcgNyAwIDExMTUuNzEgOWgxLjc5YTQuNSA0LjUgMCAwMTEuNSA4Ljc0MiIvPjxwYXRoIGQ9Im05IDE2IDMtMyAzIDMiLz48L3N2Zz4=",
+                    "url": "https://upjp.nuk.red/"
                 }
             ]
         },
