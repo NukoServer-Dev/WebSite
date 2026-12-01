@@ -1,11 +1,10 @@
 "use client";
 
-import { CircleCheck, ClipboardCopy } from "lucide-react";
 import { useEffect, useState } from "react";
 
 export default function TodayInfoPage(){
-    const [month, setMonth] = useState(new Date().getMonth());
-    const [day, setDay] = useState(new Date().getDay());
+    const [month, setMonth] = useState(1);
+    const [day, setDay] = useState(1);
 
     const [isLoading, setIsLoading] = useState(true);
     const [memories, setMemories] = useState([{
@@ -22,6 +21,11 @@ export default function TodayInfoPage(){
 
     async function fetchTodayInfo() {
         setIsLoading(true);
+
+        const now = new Date();
+
+        setMonth(now.getMonth() + 1);
+        setDay(now.getDate());
 
         const res = await fetch("/api/today/" + String(month).padStart(2, '0') + String(day).padStart(2, '0'));
 
