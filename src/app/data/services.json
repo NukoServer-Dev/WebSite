@@ -105,6 +105,12 @@
                     "description": "自分のメッセージをすぐに削除できます。",
                     "icon_url": "https://cdn.discordapp.com/avatars/1574720330579181608/0a3cc47acb646ee784d31631d4b94d88.png",
                     "url": "https://purge.nuko-server.xyz/"
+                },
+                {
+                    "name": "あけおめBot",
+                    "description": "毎日0時に新しい年になるまでの日付をお知らせしてくれます。",
+                    "icon_url": "https://cdn.discordapp.com/avatars/1579750626919841794/7430cf0f05166ab2491945ba631eccf8.png",
+                    "url": "https://canary.discord.com/oauth2/authorize?client_id=1579750626919841794"
                 }
             ]
         },
