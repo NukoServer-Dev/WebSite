@@ -70,13 +70,25 @@
             ]
         },
         {
-            "name": "Fluxer関連",
+            "name": "fluxer.com関連",
             "services": [
+                {
+                    "name": "ぬこぬこサーバー@Fluxer",
+                    "description": "開発などを行っている技術サーバーのFluxerバージョン",
+                    "icon_url": "https://cdn.discordapp.com/icons/1570290733691441254/b6ecaf2f9932fd3c8fb4691cd8b151d7.jpg",
+                    "url": "https://fluxer.gg/KVBHfTYG"
+                },
                 {
                     "name": "NukoBot@Fluxer",
                     "description": "Fluxer版のNukoBot。便利な機能が使えます。",
                     "icon_url": "/services/nukobot-fluxer.webp",
                     "url": "https://web.canary.fluxer.app/oauth2/authorize?client_id=1547950776435867649&scope=bot&permissions=8"
+                },
+                {
+                    "name": "TTSBot@Fluxer",
+                    "description": "VCのテキストをFluxerで読み上げてくれます。",
+                    "icon_url": "https://fluxerusercontent.com/avatars/1580870471405010944/f5d9134a.webp?size=160",
+                    "url": "https://canary.fluxer.com/oauth2/authorize?client_id=1580870471405010944&scope=bot&permissions=37047617"
                 }
             ]
         },
