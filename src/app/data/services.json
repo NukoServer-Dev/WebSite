@@ -89,6 +89,12 @@
                     "description": "VCのテキストをFluxerで読み上げてくれます。",
                     "icon_url": "https://fluxerusercontent.com/avatars/1580870471405010944/f5d9134a.webp?size=160",
                     "url": "https://canary.fluxer.com/oauth2/authorize?client_id=1580870471405010944&scope=bot&permissions=37047617"
+                },
+                {
+                    "name": "PinPin",
+                    "description": "メッセージをピン留めするFluxerBot",
+                    "icon_url": "https://fluxerusercontent.com/avatars/1582618138799779840/2dcfb1bc.webp?size=160",
+                    "url": "https://canary.fluxer.com/oauth2/authorize?client_id=1582618138799779840&scope=bot&permissions=93184"
                 }
             ]
         },
@@ -129,6 +135,12 @@
                     "description": "毎日0時に新しい年になるまでの日付をお知らせしてくれます。",
                     "icon_url": "https://cdn.discordapp.com/avatars/1579750626919841794/7430cf0f05166ab2491945ba631eccf8.png",
                     "url": "https://canary.discord.com/oauth2/authorize?client_id=1579750626919841794"
+                },
+                {
+                    "name": "PinBot",
+                    "description": "メッセージをピン留めするDiscordBot",
+                    "icon_url": "https://cdn.discordapp.com/avatars/1582636151284568066/7e4dff7b2ac7162b9203c7e3a6022277.png",
+                    "url": "https://canary.discord.com/oauth2/authorize?client_id=1582636151284568066"
                 }
             ]
         },
