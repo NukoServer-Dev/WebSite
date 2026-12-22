@@ -1,6 +1,12 @@
 {
     "links": [
         {
+            "name": "17loom",
+            "description": "「ひらめきに、笑いを。」をモットーに、\n実用ツールやネタ系サービスを制作している開発ブランドです。",
+            "link": "https://loom.hina17.com/",
+            "image_link": "/links/hina_loom.png"
+        },
+        {
             "name": "申請はこちら",
             "description": "申請したい方はここからでもどうぞ。",
             "link": "https://discord.gg/adEJ7SfJUN"

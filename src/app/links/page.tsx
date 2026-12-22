@@ -34,10 +34,10 @@ export default function LinksPage() {
 
             {links.length > 0 ? <div className="flex flex-wrap gap-4">
                 {links.map((link: LinkData) => <a href={link.link} key={link.link}>
-                    <div className='p-3 border rounded-sm'>
+                    <div className='p-3 border rounded-sm whitespace-pre-wrap'>
                         <span className='text-2xl'>{link.name}</span><br/>
                         {link.description}<br/>
-                        {link.image_link ? <img src={link.image_link} className="w-20 h-auto" /> : ""}
+                        {link.image_link ? <img src={link.image_link} className="w-20 h-auto rounded-3xl" /> : ""}
                     </div>
                 </a>)}
             </div> : "ロード中.."}
