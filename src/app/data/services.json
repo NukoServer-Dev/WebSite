@@ -141,6 +141,12 @@
                     "description": "メッセージをピン留めするDiscordBot",
                     "icon_url": "https://cdn.discordapp.com/avatars/1582636151284568066/7e4dff7b2ac7162b9203c7e3a6022277.png",
                     "url": "https://canary.discord.com/oauth2/authorize?client_id=1582636151284568066"
+                },
+                {
+                    "name": "EmojiList",
+                    "description": "絵文字をリスト化、ZIP化できるDiscordBot",
+                    "icon_url": "https://cdn.discordapp.com/avatars/1585502189088940115/8fa2f30fa027dbdf1291412a6814a569.png",
+                    "url": "https://emoji.nuko-server.xyz/"
                 }
             ]
         },
