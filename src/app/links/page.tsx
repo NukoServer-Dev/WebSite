@@ -7,6 +7,8 @@ interface LinkData {
     description: string,
     link: string,
     image_link?: string,
+    w?: string,
+    h?: string
 }
 
 export default function LinksPage() {
@@ -37,7 +39,7 @@ export default function LinksPage() {
                     <div className='p-3 border rounded-sm whitespace-pre-wrap'>
                         <span className='text-2xl'>{link.name}</span><br/>
                         {link.description}<br/>
-                        {link.image_link ? <img src={link.image_link} className="w-20 h-auto rounded-3xl" /> : ""}
+                        {link.image_link ? <img src={link.image_link} className={`w-${link.w ?? "20"} h-${link.h ?? "20"} rounded-3xl`} /> : ""}
                     </div>
                 </a>)}
             </div> : "ロード中.."}
