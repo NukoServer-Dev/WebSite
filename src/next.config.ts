@@ -17,6 +17,10 @@ const nextConfig: NextConfig = {
     },
   },
   output: "standalone",
+  serverExternalPackages: [
+    "discord.js",
+    "@discordjs/ws",
+  ],
 };
 
 export default nextConfig;
