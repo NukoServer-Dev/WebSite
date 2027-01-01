@@ -9,6 +9,8 @@ export default function Header() {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
     const [isMobile, setIsMobile] = useState(false);
 
+    const [year, setYear] = useState(2027)
+
     useEffect(() => {
         const isMobile = window.matchMedia("(max-width: 767px)").matches;
         setIsMobile(isMobile);
@@ -66,6 +68,16 @@ export default function Header() {
             window.removeEventListener("keydown", handleKeyDown);
         };
     }, []);
+
+    useEffect(() => {
+        async function fetchYear() {
+            const yearResp = await fetch("/api/year");
+            const yearJson = await yearResp.json();
+
+            setYear(yearJson.year);
+        }
+        fetchYear();
+    }, [])
 
     return (
         <>
@@ -218,7 +230,7 @@ export default function Header() {
 
                     <div className="nav-footer mt-10 pt-5">
                         <p className="header-muted text-xs">
-                            Copyright© 2026<br/>
+                            Copyright© 2026 ~ {year}<br/>
                             NukoServer All rights reserved.
                         </p>
                     </div>
